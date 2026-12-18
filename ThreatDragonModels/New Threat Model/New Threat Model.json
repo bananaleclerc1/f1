@@ -571,6 +571,212 @@
             }
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "zlecenie płatnosci",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "zlecenie płatnosci"
+            ],
+            "id": "cad27a1f-640a-44e1-865e-48596079ebe8",
+            "source": {
+              "x": 720,
+              "y": 185
+            },
+            "target": {
+              "x": 820,
+              "y": 285
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Dane konta",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Dane konta"
+            ],
+            "id": "572fc3b5-ae50-4f4e-8eb8-2ffec57df57e",
+            "source": {
+              "x": 722,
+              "y": 430
+            },
+            "target": {
+              "cell": "46f3f5c0-2e76-4559-b378-51225d90117b",
+              "port": "5d335aa8-a933-486c-b6ef-a45b0b691b14"
+            },
+            "vertices": [
+              {
+                "x": 870,
+                "y": 400
+              },
+              {
+                "x": 920,
+                "y": 400
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Dane zamówień i dostawy",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Dane zamówień i dostawy"
+            ],
+            "id": "94c9fe74-82f9-406c-be02-a5c899d140a1",
+            "source": {
+              "x": 717,
+              "y": 460
+            },
+            "target": {
+              "cell": "46f3f5c0-2e76-4559-b378-51225d90117b",
+              "port": "81f92b6f-c0ae-4c54-90b8-12913657e3a3"
+            },
+            "vertices": [
+              {
+                "x": 980,
+                "y": 460
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "ba7c77a8-6675-4431-bc70-c6f2da839aaf",
+            "source": {
+              "x": 270,
+              "y": 533
+            },
+            "target": {
+              "cell": "8806f84b-b2f3-4354-9916-1584cf294db7",
+              "port": "ee6f9347-1a08-462e-9b6c-696ea5b7fa85"
+            },
+            "vertices": [
+              {
+                "x": 540,
+                "y": 330
+              }
+            ]
+          },
+          {
             "position": {
               "x": 160,
               "y": 420
@@ -807,7 +1013,7 @@
           {
             "position": {
               "x": 505,
-              "y": 340.0000000000001
+              "y": 350
             },
             "size": {
               "width": 270,
@@ -1308,7 +1514,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "status płątności",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1322,23 +1528,72 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "status płątności"
             ],
-            "id": "914b1657-7562-49e6-b40b-016668f1bc54",
+            "id": "b6e16e9a-c9d5-497c-a75e-94689b824f6d",
             "source": {
-              "x": 710,
-              "y": 200
+              "x": 830,
+              "y": 320
             },
             "target": {
-              "cell": "8806f84b-b2f3-4354-9916-1584cf294db7",
-              "port": "ca5ed917-4243-4703-be1d-c14e4b533beb"
+              "x": 710,
+              "y": 380
             },
-            "vertices": [
-              {
-                "x": 860,
-                "y": 200
-              }
-            ]
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           }
         ]
       }
